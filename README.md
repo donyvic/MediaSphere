@@ -1,4 +1,4 @@
-![MediaSphere – Your Entire Media World, Connected](assets/mediasphere-logo.png)
+![MediaSphere Logo](./assets/mediasphere-logo.png)
 
 # MediaSphere
 
