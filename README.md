@@ -1,4 +1,3 @@
-![MediaSphere Logo](./assets/mediasphere-logo-final.png)
 
 ![MediaSphere Logo](./assets/mediasphere-logo-final.png)
 
