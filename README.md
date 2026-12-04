@@ -1,51 +1,69 @@
 ![MediaSphere Logo](./assets/mediasphere-logo-final.png)
+
+
 # MediaSphere
 
 ### Your Entire Media World, Connected.
 
-**MediaSphere** is a modern multimedia management application designed to bring your media experience together in one convenient environment.
+**MediaSphere** is a modern multimedia management and entertainment application designed to bring essential media experiences together in one convenient environment.
 
-Built with simplicity, flexibility and offline accessibility in mind, MediaSphere allows users to manage their local media catalogue while accessing online lyrics search when an internet connection is available.
+Enjoy a flexible media experience with offline accessibility, local catalogue management and online lyrics search.
 
-[**⬇️ DOWNLOAD MEDIASPHERE v1.0.0**](https://github.com/donyvic/MediaSphere/releases/tag/v1.0.0)
+\<p align="center">   \<a href="[https://github.com/donyvic/MediaSphere/releases/tag/v1.0.0](https://github.com/donyvic/MediaSphere/releases/tag/v1.0.0)">     \<strong>⬇️ DOWNLOAD MEDIASPHERE v1.0.0\</strong>   \</a> \</p>
 
 ---
 
 ## ✨ Key Features
 
-- **Offline Accessibility:** Use the core application without requiring an active internet connection.
-- **Media Catalogue Management:** Organize and manage your local media catalogue.
-- **Lyrics Management:** Search for lyrics online and add them to your catalogue.
-- **Local Data Storage:** Catalogue data is stored locally on the computer.
-- **Online Connectivity:** Access online lyrics search when connected to the internet.
-- **User-Friendly Experience:** A simple and convenient multimedia management environment.
+- **Offline Accessibility** – Use the core application without an active internet connection.
+- **Media Catalogue Management** – Manage your local media catalogue conveniently.
+- **Lyrics Search** – Search for available lyrics online when connected to the internet.
+- **Local Data Storage** – Keep catalogue data stored on your computer.
+- **Online Connectivity** – Access supported online features when an internet connection is available.
+- **Simple User Experience** – Enjoy a convenient multimedia management environment.
 
-## 🖥️ System Requirements
+## 🖥️ Application Overview
 
-- Operating System: Windows
-- Internet connection: Optional for core offline functionality; required for online lyrics search.
-- Storage: Sufficient space for the application and your media catalogue.
+MediaSphere brings together offline functionality and online capabilities in one application.
 
-## 📥 Installation Guide
+*Product screenshots will be added here.*
 
-1. Visit the [MediaSphere Releases page](https://github.com/donyvic/MediaSphere/releases/tag/v1.0.0).
-2. Download `MediaSphere-v1.0.0-Windows.zip`.
+## 📥 Download and Installation
+
+**Latest version: MediaSphere v1.0.0**
+
+1. Visit the [official MediaSphere Releases page](https://github.com/donyvic/MediaSphere/releases/tag/v1.0.0).
+2. Download the `release.zip` Windows package under Assets.
 3. Extract the downloaded ZIP file.
-4. Open the extracted application folder.
-5. Launch the MediaSphere application executable.
-6. Start enjoying MediaSphere!
+4. Open the extracted folder.
+5. Locate and launch the MediaSphere application.
+6. Enjoy!
+
+## 💻 System Requirements
+
+- **Platform:** Windows
+- **Storage:** Sufficient free space for the application and your media catalogue.
+- **Internet:** Optional for core offline functionality; required for online lyrics search.
 
 ## 🌐 Offline and Online Experience
 
 MediaSphere is designed to support both offline and online usage.
 
-You can continue using its core functionality without an internet connection. When connected, you can access online lyrics search and add available lyrics to your local catalogue.
+You can continue using its core functionality without an internet connection. When connected, you can search for available lyrics online and add them to your local catalogue.
 
-## 🚀 Latest Release
+**Note:** Catalogue data is stored locally on each computer. It does not automatically synchronize between different installations.
 
-**MediaSphere v1.0.0 – First Official Release**
+## 🚀 Release Information
 
-[View Release & Download](https://github.com/donyvic/MediaSphere/releases/tag/v1.0.0)
+| Detail   | Information            |
+| -------- | ---------------------- |
+| Product  | MediaSphere            |
+| Version  | 1.0.0                  |
+| Platform | Windows                |
+| Release  | First Official Release |
+| Package  | release.zip            |
+
+[**View all release details and download MediaSphere →**](https://github.com/donyvic/MediaSphere/releases/tag/v1.0.0)
 
 ## 💡 Our Vision
 
@@ -53,7 +71,7 @@ To make multimedia management more accessible, flexible and convenient by bringi
 
 ---
 
-### MediaSphere
+## MediaSphere
 
 **Create. Control. Produce. Broadcast.**
 
@@ -62,3 +80,5 @@ To make multimedia management more accessible, flexible and convenient by bringi
 Developed with passion and innovation.
 
 © 2026 MediaSphere. All rights reserved.
+
+
