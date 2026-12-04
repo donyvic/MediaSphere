@@ -9,8 +9,11 @@
 
 Enjoy a flexible media experience with offline accessibility, local catalogue management and online lyrics search.
 
-\<p align="center">   \<a href="[https://github.com/donyvic/MediaSphere/releases/tag/v1.0.0](https://github.com/donyvic/MediaSphere/releases/tag/v1.0.0)">     \<strong>⬇️ DOWNLOAD MEDIASPHERE v1.0.0\</strong>   \</a> \</p>
-
+<p align="center">
+  <a href="https://github.com/donyvic/MediaSphere/releases/tag/v1.0.0">
+    <strong>⬇️ DOWNLOAD MEDIASPHERE v1.0.0</strong>
+  </a>
+</p>
 ---
 
 ## ✨ Key Features
