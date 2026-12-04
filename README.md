@@ -7,14 +7,17 @@
 
 **MediaSphere** is a modern multimedia management and entertainment application designed to bring essential media experiences together in one convenient environment.
 
-Enjoy a flexible media experience with offline accessibility, local catalogue management and online lyrics search.
 
-<p align="center">
-  <a href="https://github.com/donyvic/MediaSphere/releases/tag/v1.0.0">
-    <strong>⬇️ DOWNLOAD MEDIASPHERE v1.0.0</strong>
-  </a>
-</p>
 ---
+
+## ⬇️ Download MediaSphere v1.0.0
+
+[**DOWNLOAD MEDIASPHERE FOR WINDOWS**](https://github.com/donyvic/MediaSphere/releases/tag/v1.0.0)
+
+Get the latest release from our official GitHub Releases page.
+
+---
+
 
 ## ✨ Key Features
 
