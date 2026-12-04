@@ -1,4 +1,4 @@
-![MediaSphere – Your Entire Media World, Connected](assets/MediaSphere%20Connected%20Media%20Branding.png)
+![MediaSphere – Your Entire Media World, Connected](assets/mediasphere-logo.png)
 
 # MediaSphere
 
