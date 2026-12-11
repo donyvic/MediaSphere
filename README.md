@@ -13,7 +13,7 @@ Enjoy a flexible media experience with offline accessibility, local catalogue ma
 
 ## ⬇️ Download MediaSphere v1.0.0
 
-[**DOWNLOAD MEDIASPHERE FOR WINDOWS**](https://github.com/donyvic/MediaSphere/releases/tag/v1.0.0)
+[**DOWNLOAD MEDIASPHERE FOR WINDOWS**](https://github.com/donyvic/MediaSphere/releases/latest)
 
 Get the latest release from our official GitHub Releases page.
 
